@@ -170,7 +170,7 @@ const BookManagement = () => {
                     onClick={() => handleEditClick(book)}
                     className="text-blue-600 hover:underline"
                   >
-                    Sửa
+                 
                   </button>
                   <button
                     onClick={() => deleteBook(book.id)}
